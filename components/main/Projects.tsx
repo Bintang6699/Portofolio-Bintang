@@ -13,7 +13,7 @@ const Projects = () => {
 
       <div className="h-full w-full flex flex-col md:flex-row gap-10 px-10">
         <ProjectCard
-          src="/projek1.png"
+          src="/projek1.PNG"
           title="Dompu Paradise"
           description="Website Yang Mempromosikan Semua Wisata Dompu Dengan UI yang modern dan interaktif."
           link="https://dompu-paradise.vercel.app/"
